@@ -29,8 +29,8 @@ public class Cell {
     public int getNumLivingNeighbors() {
         return numLivingNeighbors;
     }
-    public void setNumLivingNeighbors(int numLivingNeigbors) {
-        this.numLivingNeighbors = numLivingNeigbors;
+    public void setNumLivingNeighbors(int numLivingNeighbors) {
+        this.numLivingNeighbors = numLivingNeighbors;
     }
     public boolean isAliveNextGen() {
         return isAliveNextGen;
