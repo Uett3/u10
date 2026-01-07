@@ -86,24 +86,28 @@ public class Spielstein {
             if(brett.getBrett()[currentRow][currentCol].getDirection() == 'U'){
                 if(currentRow > 0){
                     currentRow--;
+                    continue;
                 }
             }
 
             if(brett.getBrett()[currentRow][currentCol].getDirection() == 'D'){
                 if(currentRow < brett.getDim() -1){
                     currentRow++;
+                    continue;
                 }
             }
 
             if(brett.getBrett()[currentRow][currentCol].getDirection() == 'L'){
                 if(currentCol > 0){
                     currentCol--;
+                    continue;
                 }
             }
 
             if(brett.getBrett()[currentRow][currentCol].getDirection() == 'R'){
                 if(currentCol < brett.getDim() -1 ){
                     currentCol++;
+
                 }
             }
 
