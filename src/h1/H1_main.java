@@ -4,18 +4,18 @@ public class H1_main {
 
     public static void main(String[] args) {
 
+
+        /*
+
         // Startzellen (lebendig)
         Cell[] startCells = {
-                new Cell(0, 4),
+                new Cell(0, 1),
                 new Cell(1, 1),
-                new Cell(2, 2),
-                new Cell(2, 3),
-                new Cell(3, 1),
-                new Cell(3, 2)
+                new Cell(2, 1)
         };
 
         // Grid erzeugen (4 Zeilen, 5 Spalten)
-        Grid grid = new Grid(startCells, 4, 5);
+        Grid grid = new Grid(startCells, 3, 3);
 
         System.out.println("Generation 0:");
         printGrid(grid);
@@ -30,6 +30,12 @@ public class H1_main {
         grid.computeNextGen();
         System.out.println("\nGeneration 3:");
         printGrid(grid);
+        System.out.println(grid.getGridArray()[1][1].getNumLivingNeighbors());
+        grid.getGridArray()[1][1].countLivingNeighbors(grid.getGridArray());
+        System.out.println(grid.getGridArray()[1][1].getNumLivingNeighbors());
+        grid.getGridArray()[1][1].countLivingNeighbors(grid.getGridArray());
+        System.out.println(grid.getGridArray()[1][1].getNumLivingNeighbors());
+
     }
 
     // Hilfsmethode zur Ausgabe des Grids
@@ -48,5 +54,11 @@ public class H1_main {
             }
             System.out.println();
         }
+
+         */
+
+
     }
+
+
 }
